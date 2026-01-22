@@ -1,0 +1,17 @@
+{
+    "name": "AV.Nav.Runtime",
+    "rootNamespace": "",
+    "references": [
+        "GUID:08050aeca49847a3ae4989204450c765",
+        "GUID:75469ad4d38634e559750d17036d5f7c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

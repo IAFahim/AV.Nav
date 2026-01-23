@@ -28,7 +28,7 @@
     {
       "displayName": "Navigation Sample",
       "description": "Example scene demonstrating NavCharacterController with pointer input",
-      "path": "Samples~"
+      "path": "Samples~/NavSample"
     }
   ],
   "repository": {
